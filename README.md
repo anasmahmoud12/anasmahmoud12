@@ -48,11 +48,11 @@ Computer Engineering Student | Backend Developer
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api?username=anasmahmoud12&show_icons=true&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anasmahmoud12&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
@@ -60,7 +60,7 @@ Computer Engineering Student | Backend Developer
 ## 🔥 GitHub Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=anasmahmoud12&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
@@ -68,7 +68,7 @@ Computer Engineering Student | Backend Developer
 ## 🤝 Connect with Me
 
 <p align="center">
-  <a href="YOUR_LINKEDIN_URL">
-    <img src="https://www.linkedin.com/in/anas-mahmoud-7828823b6/" />
+  <a href="https://www.linkedin.com/in/anas-mahmoud-7828823b6/">
+    <img src="https://skillicons.dev/icons?i=linkedin" />
   </a>
 </p>
