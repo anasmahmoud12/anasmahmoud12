@@ -68,7 +68,7 @@ Computer Engineering Student | Backend Developer
 ## 🤝 Connect with Me
 
 <p align="center">
-  <a href="[YOUR_LINKEDIN_URL](https://www.linkedin.com/in/anas-mahmoud-7828823b6/)">
-    <img src="https://skillicons.dev/icons?i=linkedin" />
+  <a href="YOUR_LINKEDIN_URL">
+    <img src="https://www.linkedin.com/in/anas-mahmoud-7828823b6/" />
   </a>
 </p>
